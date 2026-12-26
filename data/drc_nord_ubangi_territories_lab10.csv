@@ -1,0 +1,13 @@
+name,Province,Total_Pop,Mapped_Buildings,Health_Zones,Priority
+Yakoma,Nord-Ubangi,428500,4120,4,Critical
+Bosobolo,Nord-Ubangi,312400,2890,3,High
+Businga,Nord-Ubangi,518200,5340,4,Critical
+Mobayi-Mbongo,Nord-Ubangi,196800,1950,2,Moderate
+Gbadolite,Nord-Ubangi,284600,6420,2,High
+Bondo,Bas-Uele,389100,2410,3,High
+Ango,Bas-Uele,164900,1120,2,Moderate
+Bumba,Mongala,642000,5980,5,Critical
+Lisala,Mongala,475300,4310,3,High
+Bongandanga,Mongala,356700,2150,3,Moderate
+Libenge,Sud-Ubangi,392400,3040,3,High
+Gemena,Sud-Ubangi,718500,7850,5,Critical

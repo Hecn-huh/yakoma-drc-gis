@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+
+*.ps1
+*screenshot*.py
+*screenshot*.js
+*screenshot*.bat
+*screenshot*.cmd
